@@ -1,7 +1,10 @@
 #!/bin/csh -f
 
 #
-# Template
+# 1. create new organism (MGI_Organism)
+# 2. move GXD_Antibody to new Organism
+# 3. move PRB_Source to new Organism
+# 4. move MGI_Organism_MGIType from 40 to 169 for  _mgitype_key in (3,6,7) Segment (Probes), Antibody, Antigen
 #
 
 

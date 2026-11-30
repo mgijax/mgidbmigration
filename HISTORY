@@ -1,3 +1,9 @@
+TAG: mgidbmigration-?
+DATE: ?
+STAFF: lec
+sprt-443/create second rat in the organism table and redistribute MGI Types and data accordingly
+        modified:   sprtf/rat-wts1904.csh
+
 TAG: mgidbmigration-6-0-29-3
 TAG: mgidbmigration-6-0-29-2
 DATE: 08/26/2026

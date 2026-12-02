@@ -62,7 +62,10 @@ date | tee -a $LOG
 ${RNASEQLOAD}/bin/processWithdrawnMarkers.sh | tee -a $LOG
 
 # 5. rerun: https://www.informatics.jax.org/downloads/reports/gxdrnaseq/
-#         Jenkins/Automated Processes/Run GXD RNA Seq Report
+#         http://bhmgijenkins01lp.jax.org:10081/job/Automated%20Processes/job/Run%20GXD%20RNA%20Seq%20Report/
+
+# 6. on Test, make a backup
+#	http://bhmgijenkins01lp.jax.org:10081/job/Restore%20From%20Backup/job/Dump%20Test%20Database/
 
 date |tee -a $LOG
 

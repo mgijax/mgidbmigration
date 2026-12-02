@@ -29,6 +29,7 @@ EOSQL
 #    case bhmgidevapp01:
 #	 scp bhmgiapp01:/data/loads/mgi/mgigff3/work/MGI.composite.lengths.tsv /data/loads/mgi/mgigff3/work
 #	 cd /data/loads/mgi/rnaseqload
+#	 rm -rf raw_input_baseline.tar raw_input_differential.tar
 #	 tar -cvf raw_input_baseline.tar raw_input_baseline
 #	 tar -cvf raw_input_differential.tar raw_input_differential
 #        breaksw

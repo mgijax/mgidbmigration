@@ -1,6 +1,8 @@
 TAG: mgidbmigration-?
 DATE: ?
 STAFF: lec
+wts2-1886/sprt-419/Differential RNA-Seq Load
+sprt-414/Baseline RNA-Seq Load: experiments that require removal of genes (rows)
 sprt-443/create second rat in the organism table and redistribute MGI Types and data accordingly
         modified:   sprtf/rat-wts1904.csh
 

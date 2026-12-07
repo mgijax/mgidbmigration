@@ -61,6 +61,15 @@ ${RNASEQLOAD}/bin/run_rnaseqDiff.sh | tee -a $LOG
 date | tee -a $LOG
 ${RNASEQLOAD}/bin/processWithdrawnMarkers.sh | tee -a $LOG
 
+cat - <<EOSQL | ${PG_DBUTILS}/bin/doisql.csh $0 | tee -a $LOG
+select count(*) from GXD_HTSample_RNASeqSet where _createdby_key = 1673;
+select count(*) from GXD_HTSample_RNASeqSet where _createdby_key = 1613;
+select count(*) from GXD_HTSample_RNASeqCombined where _createdby_key = 1673;
+select count(*) from GXD_HTSample_RNASeqCombined where _createdby_key = 1613;
+--select count(*) from GXD_HTSample_RNASeq where _createdby_key = 1673;
+select count(*) from GXD_HTSample_RNASeq where _createdby_key = 1613;
+EOSQL
+
 # 5. rerun: https://www.informatics.jax.org/downloads/reports/gxdrnaseq/
 #         http://bhmgijenkins01lp.jax.org:10081/job/Automated%20Processes/job/Run%20GXD%20RNA%20Seq%20Report/
 
